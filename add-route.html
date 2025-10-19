@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة طريق جديد - وصلني</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- القائمة العلوية -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">وصلني</a>
+            </div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="route-finder.html">ابحث عن طريق</a>
+                <a href="ratings.html">التقييمات</a>
+                <a href="add-route.html" class="active">أضف طريقاً</a>
+                <a href="profile.html">الملف الشخصي</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم إضافة طريق جديد -->
+    <section class="add-route-section">
+        <div class="container">
+            <h1 class="section-title fade-in">إضافة طريق جديد</h1>
+            
+            <div class="add-route-container fade-in-delay-1">
+                <form id="add-route-form" class="add-route-form">
+                    <div class="form-group">
+                        <label for="route-name">اسم الطريق</label>
+                        <input type="text" id="route-name" placeholder="مثال: التحرير - المعادي">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="from-location">نقطة البداية</label>
+                        <input type="text" id="from-location" placeholder="مثال: ميدان التحرير">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="to-location">نقطة النهاية</label>
+                        <input type="text" id="to-location" placeholder="مثال: المعادي">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="transport-type">نوع المواصلات</label>
+                        <select id="transport-type">
+                            <option value="">اختر نوع المواصلات</option>
+                            <option value="microbus">ميكروباص 🚐</option>
+                            <option value="bus">أتوبيس 🚌</option>
+                            <option value="metro">مترو 🚇</option>
+                            <option value="tuktuk">توك توك 🛺</option>
+                            <option value="walking">مشي 🚶‍♂️</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="fare">الأجرة المتوقعة (جنيه مصري)</label>
+                        <input type="number" id="fare" placeholder="مثال: 10">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="time">الوقت التقريبي (دقيقة)</label>
+                        <input type="number" id="time" placeholder="مثال: 30">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">وصف قصير</label>
+                        <textarea id="description" placeholder="اكتب وصفاً مختصراً للطريق..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="notes">ملاحظات إضافية</label>
+                        <textarea id="notes" placeholder="أي ملاحظات إضافية مفيدة للمستخدمين..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="primary-btn">أضف الطريق</button>
+                </form>
+                
+                <div class="success-message">
+                    <div class="success-icon">✓</div>
+                    <h3>تم إضافة الطريق بنجاح!</h3>
+                    <p>شكراً لمساهمتك في مساعدة الآخرين.</p>
+                </div>
+            </div>
+            
+            <div class="add-route-tips fade-in-delay-2">
+                <h2>نصائح لإضافة طريق مفيد</h2>
+                <ul>
+                    <li>كن دقيقاً في تحديد نقاط البداية والنهاية.</li>
+                    <li>أضف معلومات عن أوقات الذروة إن وجدت.</li>
+                    <li>اذكر أي نقاط مهمة في الطريق مثل المحطات الرئيسية.</li>
+                    <li>حدد الأجرة الحالية بدقة لمساعدة المستخدمين على تجنب دفع أكثر من اللازم.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">عن وصلني</a>
+                <a href="#">سياسة الخصوصية</a>
+                <a href="#">اتصل بنا</a>
+            </div>
+            <div class="copyright">
+                Copyright © 2025 Wasalny
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

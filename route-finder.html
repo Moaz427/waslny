@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختيار الوجهة - وصلني</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- القائمة العلوية -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">وصلني</a>
+            </div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="route-finder.html" class="active">ابحث عن طريق</a>
+                <a href="ratings.html">التقييمات</a>
+                <a href="add-route.html">أضف طريقاً</a>
+                <a href="profile.html">الملف الشخصي</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم اختيار الوجهة -->
+    <section class="route-finder-section">
+        <div class="container">
+            <h1 class="section-title fade-in">اختيار الوجهة</h1>
+            
+            <div class="route-finder-container fade-in-delay-1">
+                <form id="route-form" class="route-form">
+                    <div class="input-group">
+                        <label for="from-location">من أين تبدأ؟</label>
+                        <input type="text" id="from-location" placeholder="أدخل نقطة البداية">
+                        <button type="button" class="location-btn">استخدم موقعي الحالي 📍</button>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="to-location">إلى أين تذهب؟</label>
+                        <input type="text" id="to-location" placeholder="أدخل الوجهة">
+                    </div>
+                    
+                    <button type="submit" class="primary-btn">اعرض الطريق</button>
+                </form>
+                
+                <div class="map-preview">
+                    <div class="map-placeholder">
+                        <p>سيتم عرض الخريطة هنا</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="example-routes fade-in-delay-2">
+                <h2>أمثلة على الطرق الشائعة</h2>
+                
+                <div class="routes-grid">
+                    <!-- مثال طريق 1 -->
+                    <div class="route-card">
+                        <div class="route-header">
+                            <div class="route-info">
+                                <h3>من: ميدان التحرير</h3>
+                                <h3>إلى: المعادي</h3>
+                            </div>
+                            <div class="transport-icon microbus">🚐</div>
+                        </div>
+                        <div class="route-details">
+                            <div class="detail-item">
+                                <span class="label">نوع المواصلات:</span>
+                                <span>ميكروباص</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">الزمن التقريبي:</span>
+                                <span>35 دقيقة</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">الأجرة المتوقعة:</span>
+                                <span>10 جنيه</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">التقييم:</span>
+                                <span class="stars">⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                        <a href="route-details.html" class="secondary-btn">عرض تفاصيل الطريق</a>
+                    </div>
+                    
+                    <!-- مثال طريق 2 -->
+                    <div class="route-card">
+                        <div class="route-header">
+                            <div class="route-info">
+                                <h3>من: مدينة نصر</h3>
+                                <h3>إلى: وسط البلد</h3>
+                            </div>
+                            <div class="transport-icon metro">🚇</div>
+                        </div>
+                        <div class="route-details">
+                            <div class="detail-item">
+                                <span class="label">نوع المواصلات:</span>
+                                <span>مترو</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">الزمن التقريبي:</span>
+                                <span>25 دقيقة</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">الأجرة المتوقعة:</span>
+                                <span>5 جنيه</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">التقييم:</span>
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                        <a href="route-details.html" class="secondary-btn">عرض تفاصيل الطريق</a>
+                    </div>
+                    
+                    <!-- مثال طريق 3 -->
+                    <div class="route-card">
+                        <div class="route-header">
+                            <div class="route-info">
+                                <h3>من: الهرم</h3>
+                                <h3>إلى: المهندسين</h3>
+                            </div>
+                            <div class="transport-icon bus">🚌</div>
+                        </div>
+                        <div class="route-details">
+                            <div class="detail-item">
+                                <span class="label">نوع المواصلات:</span>
+                                <span>أتوبيس</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">الزمن التقريبي:</span>
+                                <span>40 دقيقة</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">الأجرة المتوقعة:</span>
+                                <span>7 جنيه</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">التقييم:</span>
+                                <span class="stars">⭐⭐⭐</span>
+                            </div>
+                        </div>
+                        <a href="route-details.html" class="secondary-btn">عرض تفاصيل الطريق</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">عن وصلني</a>
+                <a href="#">سياسة الخصوصية</a>
+                <a href="#">اتصل بنا</a>
+            </div>
+            <div class="copyright">
+                Copyright © 2025 Wasalny
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

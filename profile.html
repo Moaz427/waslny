@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف الشخصي - وصلني</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- القائمة العلوية -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">وصلني</a>
+            </div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="route-finder.html">ابحث عن طريق</a>
+                <a href="ratings.html">التقييمات</a>
+                <a href="add-route.html">أضف طريقاً</a>
+                <a href="profile.html" class="active">الملف الشخصي</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم الملف الشخصي -->
+    <section class="profile-section">
+        <div class="container">
+            <h1 class="section-title fade-in">الملف الشخصي</h1>
+            
+            <div class="profile-container fade-in-delay-1">
+                <div class="profile-header">
+                    
+                    <div class="profile-user-info">
+                        <div class="profile-avatar">
+                            <span>م</span>
+                            <div class="edit-avatar">
+                                <i class="edit-icon">📷</i>
+                            </div>
+                        </div>
+                        <div class="profile-info">
+                            <h2 class="profile-name">محمد أحمد</h2>
+                            <p class="profile-date"><i class="date-icon">📅</i> عضو منذ يناير 2025</p>
+                            <p class="profile-location"><i class="location-icon">📍</i> القاهرة، مصر</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon">🛣️</div>
+                        <div class="stat-value">12</div>
+                        <div class="stat-label">الطرق المضافة</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-value">28</div>
+                        <div class="stat-label">التقييمات</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">📊</div>
+                        <div class="stat-value">4.7</div>
+                        <div class="stat-label">متوسط التقييم</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">🔖</div>
+                        <div class="stat-value">5</div>
+                        <div class="stat-label">الطرق المحفوظة</div>
+                    </div>
+                </div>
+                
+                <div class="profile-actions">
+                    <button class="action-btn routes-btn"><i class="btn-icon">🛣️</i> طرقي المضافة</button>
+                    <button id="dark-mode-btn" class="action-btn dark-mode-btn"><i class="btn-icon">🌙</i> الوضع الليلي</button>
+                    <button class="action-btn logout-btn"><i class="btn-icon">🚪</i> تسجيل الخروج</button>
+                </div>
+            </div>
+            
+            <div class="profile-content fade-in-delay-2">
+                <div class="profile-tabs">
+                    <button class="tab-btn active" data-tab="routes">طرقي المضافة</button>
+                    <button class="tab-btn" data-tab="ratings">تقييماتي</button>
+                    <button class="tab-btn" data-tab="saved">الطرق المحفوظة</button>
+                </div>
+                
+                <div class="tab-content active" id="routes-tab">
+                    <div class="routes-grid">
+                        <!-- طريق 1 -->
+                        <div class="route-card">
+                            <div class="route-header">
+                                <div class="route-info">
+                                    <h3>من: ميدان التحرير</h3>
+                                    <h3>إلى: المعادي</h3>
+                                </div>
+                                <div class="transport-icon microbus">🚐</div>
+                            </div>
+                            <div class="route-details">
+                                <div class="detail-item">
+                                    <span class="label">نوع المواصلات:</span>
+                                    <span>ميكروباص</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">الزمن التقريبي:</span>
+                                    <span>35 دقيقة</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">الأجرة المتوقعة:</span>
+                                    <span>10 جنيه</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">التقييم:</span>
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                </div>
+                            </div>
+                            <div class="route-actions">
+                                <a href="route-details.html" class="secondary-btn">عرض التفاصيل</a>
+                                <button class="icon-btn edit-btn">✏️</button>
+                                <button class="icon-btn delete-btn">🗑️</button>
+                            </div>
+                        </div>
+                        
+                        <!-- طريق 2 -->
+                        <div class="route-card">
+                            <div class="route-header">
+                                <div class="route-info">
+                                    <h3>من: مدينة نصر</h3>
+                                    <h3>إلى: وسط البلد</h3>
+                                </div>
+                                <div class="transport-icon metro">🚇</div>
+                            </div>
+                            <div class="route-details">
+                                <div class="detail-item">
+                                    <span class="label">نوع المواصلات:</span>
+                                    <span>مترو</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">الزمن التقريبي:</span>
+                                    <span>25 دقيقة</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">الأجرة المتوقعة:</span>
+                                    <span>5 جنيه</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">التقييم:</span>
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                </div>
+                            </div>
+                            <div class="route-actions">
+                                <a href="route-details.html" class="secondary-btn">عرض التفاصيل</a>
+                                <button class="icon-btn edit-btn">✏️</button>
+                                <button class="icon-btn delete-btn">🗑️</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="ratings-tab">
+                    <div class="user-ratings">
+                        <!-- تقييم 1 -->
+                        <div class="user-rating">
+                            <div class="rating-content">
+                                <div class="route-name">التحرير - المعادي (ميكروباص 🚐)</div>
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <p class="rating-text">طريق سريع وسهل، الميكروباص متوفر دائماً والسعر ثابت.</p>
+                                <div class="rating-date">منذ 3 أيام</div>
+                            </div>
+                            <div class="rating-actions">
+                                <button class="icon-btn edit-btn">✏️</button>
+                                <button class="icon-btn delete-btn">🗑️</button>
+                            </div>
+                        </div>
+                        
+                        <!-- تقييم 2 -->
+                        <div class="user-rating">
+                            <div class="rating-content">
+                                <div class="route-name">مدينة نصر - وسط البلد (مترو 🚇)</div>
+                                <div class="stars">⭐⭐⭐⭐</div>
+                                <p class="rating-text">المترو مزدحم في ساعات الذروة لكنه يظل الخيار الأفضل من حيث السرعة والتكلفة.</p>
+                                <div class="rating-date">منذ أسبوع</div>
+                            </div>
+                            <div class="rating-actions">
+                                <button class="icon-btn edit-btn">✏️</button>
+                                <button class="icon-btn delete-btn">🗑️</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="saved-tab">
+                    <div class="routes-grid">
+                        <!-- طريق محفوظ -->
+                        <div class="route-card">
+                            <div class="route-header">
+                                <div class="route-info">
+                                    <h3>من: الهرم</h3>
+                                    <h3>إلى: المهندسين</h3>
+                                </div>
+                                <div class="transport-icon bus">🚌</div>
+                            </div>
+                            <div class="route-details">
+                                <div class="detail-item">
+                                    <span class="label">نوع المواصلات:</span>
+                                    <span>أتوبيس</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">الزمن التقريبي:</span>
+                                    <span>40 دقيقة</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">الأجرة المتوقعة:</span>
+                                    <span>7 جنيه</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">التقييم:</span>
+                                    <span class="stars">⭐⭐⭐</span>
+                                </div>
+                            </div>
+                            <div class="route-actions">
+                                <a href="route-details.html" class="secondary-btn">عرض التفاصيل</a>
+                                <button class="icon-btn bookmark-btn">🔖</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">عن وصلني</a>
+                <a href="#">سياسة الخصوصية</a>
+                <a href="#">اتصل بنا</a>
+            </div>
+            <div class="copyright">
+                Copyright © 2025 Wasalny
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
